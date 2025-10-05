@@ -1,0 +1,18 @@
+  </main>
+  <footer>
+    <p>&copy; <%= new Date().getFullYear() %> Kelvin Ofoeyeno</p>
+  </footer>
+
+    <script>
+    (function(){
+      const toggle = document.getElementById('nav-toggle');
+      const nav = document.getElementById('main-nav');
+
+      toggle.addEventListener('click', () => {
+        const expanded = nav.getAttribute('aria-expanded') === 'true';
+        nav.setAttribute('aria-expanded', String(!expanded));
+      });
+    })();
+  </script>
+</body>
+</html>

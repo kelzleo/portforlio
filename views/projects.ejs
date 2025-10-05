@@ -1,0 +1,63 @@
+<%- include('partials/header') %>
+
+<section class="section container">
+  <div class="hero-card">
+    <h2>Projects</h2>
+    <p class="lead">Selected projects — highlights, tech and links to code or live demos.</p>
+  </div>
+
+  <div class="section" style="margin-top:18px">
+    <div class="projects-grid">
+      <!-- Project 1 -->
+      <article class="project-card">
+        <div class="project-meta">
+          <div>
+            <div class="project-title">EliteFans</div>
+            <div class="project-desc">A creator subscription platform with private messaging, payments and analytics.</div>
+          </div>
+          <div class="kv">2024</div>
+        </div>
+
+        <div class="tech-list">
+          <span class="tag">React</span>
+          <span class="tag">Node.js</span>
+          <span class="tag">Express</span>
+          <span class="tag">MongoDB</span>
+          <span class="tag">Flutterwave</span>
+        </div>
+
+        <div style="margin-top:12px;display:flex;gap:8px">
+          <a class="btn" href="https://github.com/kelzleo/ELITEFANS" target="_blank">View code</a>
+          <a class="btn secondary" href="#" target="_blank">Live demo</a>
+        </div>
+      </article>
+
+      <!-- Project 2 -->
+      <article class="project-card">
+        <div class="project-meta">
+          <div>
+            <div class="project-title">Artist Engagement Platform</div>
+            <div class="project-desc">Fan engagement site with admin dashboard and responsive publishing tools.</div>
+          </div>
+          <div class="kv">2023</div>
+        </div>
+
+        <div class="tech-list">
+          <span class="tag">Node.js</span>
+          <span class="tag">EJS</span>
+          <span class="tag">MongoDB</span>
+          <span class="tag">Google Cloud</span>
+        </div>
+
+        <div style="margin-top:12px;display:flex;gap:8px">
+          <a class="btn" href="https://github.com/kelzleo" target="_blank">See repos</a>
+          <a class="btn secondary" href="#" target="_blank">Case study</a>
+        </div>
+      </article>
+
+      <!-- add more project-card blocks or loop through repos -->
+    </div>
+  </div>
+</section>
+
+<%- include('partials/footer') %>
