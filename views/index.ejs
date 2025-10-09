@@ -1,9 +1,29 @@
 <%- include('partials/header') %>
-<section class="hero">
-  <h1>Kelvin Toritseju Ofoeyeno</h1>
-  <p>Software Developer | Full Stack Engineer</p>
-  <a href="https://github.com/kelzleo" target="_blank">GitHub</a>
-  <a href="https://www.linkedin.com/in/kelvin-ofoeyeno" target="_blank">LinkedIn</a>
-  <a href="/Kelvin-Ofoeyeno-CV.pdf" download>Download CV</a>
+
+<section class="page hero-page container">
+  <div class="hero-inner">
+    <div class="hero-left">
+      <h1 class="hero-title">Hello — I'm <span class="accent">Kelvin Toritseju Ofoeyeno</span></h1>
+      <p class="hero-sub">Full-Stack Software Developer. I build performant web apps and delightful user experiences using JavaScript, Node.js, React and modern tooling.</p>
+
+      <div class="hero-links">
+        <a class="btn" href="/projects">View projects</a>
+        <a class="btn secondary" href="https://github.com/kelzleo" target="_blank" rel="noopener">GitHub</a>
+        <a class="btn ghost" href="/Kelvin-Ofoeyeno_CV[1][1].pdf" download>Download CV</a>
+      </div>
+
+      <div class="hero-meta">
+        <span>React • Node.js • Express • EJS • MongoDB • Payments</span>
+      </div>
+    </div>
+
+    <aside class="hero-right">
+      <div class="profile-ring">
+        <!-- put a high-res circular-cropped profile at public/img/profile.png -->
+        <img src="/img/profile.png" alt="Kelvin Ofoeyeno" class="profile-img">
+      </div>
+    </aside>
+  </div>
 </section>
+
 <%- include('partials/footer') %>
